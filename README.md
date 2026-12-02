@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00b8d9&center=true&vCenter=true&width=720&lines=Cyber+Security+undergraduate+at+SLIIT;I+build+secure+full-stack+applications;Open+to+Cyber+Security+internships;Always+learning,+always+building" alt="Cyber Security undergraduate at SLIIT. I build secure full-stack applications. Open to Cyber Security internships." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00b8d9&center=true&vCenter=true&width=720&lines=Cyber+Security+undergraduate+at+SLIIT;I+build+secure+full-stack+applications;Security+by+design,+not+as+an+afterthought;Always+learning,+always+building" alt="Cyber Security undergraduate at SLIIT. I build secure full-stack applications." />
 </div>
 
 <br>
@@ -12,7 +12,7 @@
   <a href="https://www.sliit.lk/"><img src="https://img.shields.io/badge/🎓_SLIIT-BSc_(Hons)_IT-00b8d9?style=for-the-badge" alt="BSc (Hons) in Information Technology at SLIIT" /></a>
   <img src="https://img.shields.io/badge/🔐_Specialisation-Cyber_Security-00c98d?style=for-the-badge" alt="Cyber Security specialisation" />
   <img src="https://img.shields.io/badge/📚_Year_2-Semester_2-20c997?style=for-the-badge" alt="Year 2, Semester 2" />
-  <img src="https://img.shields.io/badge/💼_Open_to-Internships-10b981?style=for-the-badge" alt="Open to internships" />
+  <img src="https://img.shields.io/badge/🛠️_Focus-Secure_Development-10b981?style=for-the-badge" alt="Focus on secure development" />
 </div>
 
 <br>
@@ -29,7 +29,7 @@
 
 I'm a **BSc (Hons) Information Technology** undergraduate at **SLIIT** (graduating 2029), specialising in **Cyber Security**. I like building full-stack applications with Java, Spring Boot and React, with security and clean data handling designed in from the start rather than bolted on.
 
-I'm currently looking for a **Cyber Security internship**, and I'm also open to software engineering, Java development and general IT roles.
+Outside lectures, I spend my time building projects, solving problems on LeetCode, and learning how systems get attacked and defended, so I can build them better.
 
 | | |
 |---|---|
@@ -37,7 +37,7 @@ I'm currently looking for a **Cyber Security internship**, and I'm also open to 
 | 🔭 **Currently building** | A university management web app (React, Node.js, MongoDB) |
 | 🧩 **Practising** | Data structures and algorithms on LeetCode, in Java |
 | 💡 **Interests** | Cyber Security · Full-Stack Development · Databases · Machine Learning · IoT and Embedded Systems |
-| 💼 **Looking for** | Cyber Security internship · Software Engineering · Java Development · IT roles |
+| 🎯 **Focus** | Secure application development · Network security · Databases · Problem solving |
 
 ---
 
@@ -214,7 +214,7 @@ Cyber Security specialisation modules in progress.
 
 ## 🤝 Let's Connect
 
-I'm actively looking for a **Cyber Security internship** in Sri Lanka or remote. If you're hiring, or just want to talk security, Java or full-stack development, reach out on **[LinkedIn](https://www.linkedin.com/in/lojanasarma/)**.
+If you want to talk security, Java, or full-stack development, or you're working on something interesting, reach out on **[LinkedIn](https://www.linkedin.com/in/lojanasarma/)**.
 
 <div align="center">
 
