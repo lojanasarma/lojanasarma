@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00b8d9&center=true&vCenter=true&width=720&lines=Cyber+Security+undergraduate+at+SLIIT;I+build+secure+full-stack+applications;Security+by+design,+not+as+an+afterthought;Always+learning,+always+building" alt="Cyber Security undergraduate at SLIIT. I build secure full-stack applications." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00b8d9&center=true&vCenter=true&width=720&lines=Cyber+Security+undergraduate+at+SLIIT;I+build+secure+full-stack+%26+mobile+apps;Security+by+design,+not+as+an+afterthought;Always+learning,+always+building" alt="Cyber Security undergraduate at SLIIT. I build secure full-stack and mobile apps." />
 </div>
 
 <br>
@@ -27,56 +27,77 @@
 
 ## 👋 About Me
 
-I'm a **BSc (Hons) Information Technology** undergraduate at **SLIIT** (graduating 2029), specialising in **Cyber Security**. I like building full-stack applications with Java, Spring Boot and React, with security and clean data handling designed in from the start rather than bolted on.
+I'm a **BSc (Hons) Information Technology** undergraduate at **SLIIT** (graduating 2029), specialising in **Cyber Security**. I build full-stack web, mobile, and AI-integrated applications with Java (Spring Boot), Node.js (Express), React, React Native, and Python—with security and clean data handling designed in from the start rather than bolted on.
 
-Outside lectures, I spend my time building projects, solving problems on LeetCode, and learning how systems get attacked and defended, so I can build them better.
+Outside lectures, I spend my time building projects, participating in hackathons, solving problems on LeetCode, and learning how systems get attacked and defended so I can build them better.
 
 | | |
 |---|---|
 | 🎓 **Studying** | BSc (Hons) IT, Cyber Security specialisation, Year 2 Semester 2 |
-| 🔭 **Currently building** | A university management web app (React, Node.js, MongoDB) |
+| 🚀 **Recently built** | WasteLess AI (InnoHack '26), Stillhouse (React Native + Express), Linux Security Audit |
 | 🧩 **Practising** | Data structures and algorithms on LeetCode, in Java |
-| 💡 **Interests** | Cyber Security · Full-Stack Development · Databases · Machine Learning · IoT and Embedded Systems |
-| 🎯 **Focus** | Secure application development · Network security · Databases · Problem solving |
+| 💡 **Interests** | Cyber Security · Full-Stack Web & Mobile · AI/LLM Integration · Databases · Linux & IoT |
+| 🎯 **Focus** | Secure application development · Network & Linux security · Problem solving |
 
 ---
 
 ## 🚀 Featured Projects
 
+### 🏆 WasteLess AI — Dairy Edition *(InnoHack '26 · Team KYNTRIX)*
+*AI decision-support prototype · Hackathon project*
+
+Built an AI decision-support prototype for dairy retailers featuring an 8-round LLM tool-calling agent loop (`AgentService`, `ToolRegistry`, `ChallengeTool`) integrated with Google Gemini (`gemini-3.5-flash-lite`) via an OpenAI-compatible chat-completions API to assess expiry waste risk, enforce margin floors, and suggest reorder quantities.
+
+`Java 17+` `Spring Boot 3.5` `Gemini API` `LLM Tool Calling` `Maven` `Jackson` `HTML/CSS/JS`
+
+### 📱 [Stillhouse — Hotel Reservation Management System](https://github.com/lojanasarma/stillhouse-hotel-reservation)
+*Full-stack mobile application*
+
+A cross-platform React Native (Expo) hotel booking app with guest and admin workflows, backed by a Node.js/Express REST API with Mongoose/MongoDB persistence, JWT bearer-token authentication, password hashing, room CRUD, date-overlap protection, and Cloudinary image uploads.
+
+`React Native` `Expo` `Node.js` `Express` `MongoDB` `JWT` `Cloudinary`
+
+### ⛽ [AutoFlow Sri Lanka](https://github.com/lojanasarma/AutoFlowSriLanka)
+*Full-stack web application*
+
+A vehicle service and fuel station operations portal. Contributed to the **Fuel Management** module covering station inventory tracking, stock updates, movement history, fuel logs, and operational summaries with role-based JWT and BCrypt authentication.
+
+`Java 21` `Spring Boot 3.4.1` `React 19` `MySQL` `Spring Data JPA` `JWT`
+
 ### 🎓 [Home Tutor Search & Booking System](https://github.com/IT25100002/OOP_Project)
 *Full-stack web application*
 
-A platform that connects students with tutors, featuring JWT authentication, role-based workflows, search built on merge sort and a binary search tree, and an admin dashboard.
+A multi-role platform connecting students, tutors, and admins, featuring JWT authentication, Spring Security role-based workflows, merge sort and binary search tree tutor filtering, and an admin dashboard. Contributed to the **User Management** module.
 
-`Java 21` `Spring Boot 3.2.4` `Spring Security` `React 19` `MySQL` `JWT`
+`Java 21` `Spring Boot 3.2.4` `Spring Security` `React 19` `Vite` `MySQL` `JWT`
 
-### 📊 Customer Segmentation with K-Means
+### 🛡️ [Linux Security Audit & Brute-Force Log Analyzer](https://github.com/lojanasarma/linux-security-audit)
+*Blue Team / Linux automation*
+
+A Bash automation script (`security_audit.sh`) for authentication log threat hunting (ranking failed SSH login IPs with `grep`/`awk`/`sort`), world-writable and file permission auditing (`find`), system resource snapshots, and daily `.tar.gz` forensic report archiving via `cron`.
+
+`Linux` `Bash` `grep` `awk` `find` `tar` `cron`
+
+### 📊 [Customer Segmentation with K-Means](https://github.com/lojanasarma/Ecommerce-Customer-Segmentation)
 *Machine learning · SLIIT IT2011 (Artificial Intelligence and Machine Learning)*
 
-RFM-based customer segmentation using K-Means clustering, comparing results from scaled features against PCA-reduced features.
+RFM-based customer segmentation using K-Means clustering, comparing results from scaled features against PCA-reduced features using validation metrics.
 
-`Python` `Jupyter Notebook` `pandas` `scikit-learn` `K-Means` `PCA`
+`Python` `Jupyter Notebook` `pandas` `scikit-learn` `SciPy` `K-Means` `PCA`
 
 ### 🌐 Enterprise Network Infrastructure
 *Network design · Group project*
 
-Design and implementation of an enterprise network covering routing, switching, VLANs, access control lists, security policies and subnetting.
+Design and implementation of a two-floor enterprise network covering requirements, logical/physical topology, Cat6 and fiber cabling, VLANs, routing, access control lists, and budgeting.
 
-`Cisco` `Networking` `VLANs` `ACLs`
+`Cisco Packet Tracer` `Networking` `VLANs` `ACLs`
 
 ### ☔ Automated Cloth Drying System
 *IoT project*
 
-A weather-responsive system that detects rain and automatically retracts a clothes-drying rack.
+A weather-responsive system using ESP32, a rain sensor, servo motor, and Blynk app integration that detects rain and automatically retracts a clothes-drying rack.
 
-`Arduino` `IoT Sensors` `Embedded C`
-
-### 🏫 University Web Application
-*Web development · In progress*
-
-A university management application for students and faculty.
-
-`React` `Node.js` `MongoDB`
+`ESP32` `Arduino IDE` `IoT Sensors` `Blynk`
 
 ---
 
@@ -84,9 +105,9 @@ A university management application for students and faculty.
 
 Where my coursework and projects touch security so far:
 
-- **Application security:** JWT authentication, role-based access control and Spring Security in the Home Tutor system
-- **Network security:** VLAN segmentation, access control lists and security policies in the enterprise network project
-- **Data and databases:** database design and development (IT2140) with an emphasis on sound data handling
+- **Application & API security:** JWT authentication, BCrypt password hashing, and role-based access control across Spring Security (Home Tutor, AutoFlow Sri Lanka) and Express middleware (Stillhouse)
+- **Linux & Blue Team automation:** Automated SSH brute-force log analysis, world-writable file permission auditing, and `cron`-scheduled forensic archiving (`linux-security-audit`)
+- **Network security:** VLAN segmentation, access control lists, firewalls, IDS, and security policies in the enterprise network project
 - **Specialisation:** Cyber Security modules at SLIIT, now underway
 
 ---
@@ -115,21 +136,26 @@ Where my coursework and projects touch security so far:
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Embedded C](https://img.shields.io/badge/Embedded_C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white)
 <br>
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 <br>
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 <br>
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=spring&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Cisco](https://img.shields.io/badge/Cisco_Networking-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
 <br>
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
@@ -138,6 +164,7 @@ Where my coursework and projects touch security so far:
 <br>
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apache-maven&logoColor=white)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 
